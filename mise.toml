@@ -15,3 +15,8 @@ run = "./build.sh clj-paren-repair.main clj-paren-repair"
 [tasks."build:all"]
 description = "Build all native binaries"
 depends = ["build:clj-nrepl-eval", "build:clj-paren-repair"]
+
+[tasks."release"]
+description = "Create or update a GitHub release for the current platform; tag = upstream submodule tag"
+depends = ["build:all"]
+run = "./release.sh"
