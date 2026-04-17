@@ -1,0 +1,27 @@
+[
+  {
+    "name": "java.io.Reader",
+    "allPublicMethods": true,
+    "queryAllPublicMethods": true
+  },
+  {
+    "name": "java.io.FilterReader",
+    "allPublicMethods": true,
+    "queryAllPublicMethods": true
+  },
+  {
+    "name": "java.io.PushbackReader",
+    "allPublicMethods": true,
+    "queryAllPublicMethods": true
+  },
+  {
+    "name": "java.io.BufferedReader",
+    "allPublicMethods": true,
+    "queryAllPublicMethods": true
+  },
+  {
+    "name": "clojure.lang.LineNumberingPushbackReader",
+    "allPublicMethods": true,
+    "queryAllPublicMethods": true
+  }
+]

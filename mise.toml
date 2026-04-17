@@ -3,3 +3,15 @@ babashka = "latest"
 clojure = "latest"
 graalvm = "latest"
 java = "temurin-25"
+
+[tasks."build:clj-nrepl-eval"]
+description = "Build native clj-nrepl-eval binary"
+run = "./build.sh clj-nrepl-eval.main clj-nrepl-eval"
+
+[tasks."build:clj-paren-repair"]
+description = "Build native clj-paren-repair binary"
+run = "./build.sh clj-paren-repair.main clj-paren-repair"
+
+[tasks."build:all"]
+description = "Build all native binaries"
+depends = ["build:clj-nrepl-eval", "build:clj-paren-repair"]

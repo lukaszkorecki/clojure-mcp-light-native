@@ -1,0 +1,5 @@
+/classes/
+/bin/
+/.cpcache/
+/.clj-kondo/
+*.log

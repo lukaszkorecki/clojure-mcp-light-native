@@ -1,0 +1,3 @@
+[submodule "clojure-mcp-light"]
+	path = clojure-mcp-light
+	url = https://github.com/bhauman/clojure-mcp-light.git
