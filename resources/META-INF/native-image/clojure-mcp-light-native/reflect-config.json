@@ -23,5 +23,53 @@
     "name": "clojure.lang.LineNumberingPushbackReader",
     "allPublicMethods": true,
     "queryAllPublicMethods": true
+  },
+  {
+    "name": "java.net.Socket",
+    "allDeclaredConstructors": true,
+    "allPublicMethods": true,
+    "queryAllPublicMethods": true
+  },
+  {
+    "name": "java.net.InetSocketAddress",
+    "allDeclaredConstructors": true,
+    "allPublicMethods": true,
+    "queryAllPublicMethods": true
+  },
+  {
+    "name": "java.net.SocketTimeoutException",
+    "allPublicMethods": true
+  },
+  {
+    "name": "java.io.BufferedOutputStream",
+    "allDeclaredConstructors": true,
+    "allPublicMethods": true,
+    "queryAllPublicMethods": true
+  },
+  {
+    "name": "java.io.PushbackInputStream",
+    "allDeclaredConstructors": true,
+    "allPublicMethods": true,
+    "queryAllPublicMethods": true
+  },
+  {
+    "name": "java.lang.ProcessHandle",
+    "allPublicMethods": true,
+    "queryAllPublicMethods": true
+  },
+  {
+    "name": "java.security.MessageDigest",
+    "allPublicMethods": true,
+    "queryAllPublicMethods": true
+  },
+  {
+    "name": "java.util.concurrent.TimeUnit",
+    "allPublicMethods": true,
+    "queryAllPublicMethods": true
+  },
+  {
+    "name": "java.util.UUID",
+    "allPublicMethods": true,
+    "queryAllPublicMethods": true
   }
 ]
